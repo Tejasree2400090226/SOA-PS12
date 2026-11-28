@@ -1,9 +1,6 @@
 package com.klu.submission.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 @Entity
 public class Submission {
@@ -14,6 +11,8 @@ public class Submission {
 
     private Long examId;
     private Long studentId;
+
+    @Column(columnDefinition = "TEXT")
     private String answers;
 
     public Submission() {

@@ -1,0 +1,5 @@
+package com.klu.submission.config;
+
+public class RestTemplateConfig {
+
+}

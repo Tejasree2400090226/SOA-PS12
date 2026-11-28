@@ -1,0 +1,5 @@
+package com.klu.evaluation.dto;
+
+public class QuestionDTO {
+
+}
