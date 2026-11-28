@@ -97,3 +97,53 @@
 2026-09-30 08:39:07.872: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-09-30 08:39:07.872: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-09-30 08:56:56.118: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-30 10:31:17.799: [INFO] CurrentProfilePath: C:\Users\Tejasree\OneDrive\Desktop\evensem\full stack\section-51\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-30 10:31:17.799: [INFO] Profiles total count: 1
+2026-09-30 10:31:17.799: [INFO] Profile: name=Profile 1 path=C:\Users\Tejasree\OneDrive\Desktop\evensem\full stack\section-51\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-22T15:36:08.139Z
+2026-09-30 10:31:17.799: [INFO] LastUsedProfileDir: C:\Users\Tejasree\OneDrive\Desktop\evensem\full stack\section-51\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-30 10:31:17.799: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Tejasree\OneDrive\Desktop\evensem\full stack\section-51\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-22T15:36:08.139Z
+2026-09-30 10:31:17.799: [INFO] OnDoneLoading sync enabled: 0
+2026-09-30 10:31:17.799: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-09-30 10:31:17.799: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-09-30 10:31:17.799: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-30 11:21:49.782: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 18:06:18.995: [INFO] CurrentProfilePath: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 18:06:18.995: [INFO] Profiles total count: 1
+2026-10-29 18:06:18.995: [INFO] Profile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-22T15:36:08.139Z
+2026-10-29 18:06:18.995: [INFO] LastUsedProfileDir: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 18:06:18.995: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-22T15:36:08.139Z
+2026-10-29 18:06:18.995: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 18:06:18.995: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 18:06:18.995: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 18:06:18.995: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 18:06:34.416: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 18:06:36.921: [INFO] CurrentProfilePath: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 18:06:36.921: [INFO] Profiles total count: 1
+2026-10-29 18:06:36.921: [INFO] Profile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-29T18:06:23.653Z
+2026-10-29 18:06:36.922: [INFO] LastUsedProfileDir: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 18:06:36.922: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-29T18:06:23.653Z
+2026-10-29 18:06:36.922: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 18:06:36.922: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 18:06:36.922: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 18:06:36.922: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 18:13:51.309: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 18:14:48.376: [INFO] CurrentProfilePath: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 18:14:48.376: [INFO] Profiles total count: 1
+2026-10-29 18:14:48.376: [INFO] Profile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-29T18:06:23.653Z
+2026-10-29 18:14:48.376: [INFO] LastUsedProfileDir: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 18:14:48.376: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-29T18:06:23.653Z
+2026-10-29 18:14:48.376: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 18:14:48.376: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 18:14:48.376: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 18:14:48.376: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 20:34:59.894: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 20:45:35.489: [INFO] CurrentProfilePath: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 20:45:35.489: [INFO] Profiles total count: 1
+2026-10-29 20:45:35.489: [INFO] Profile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-29T18:06:23.653Z
+2026-10-29 20:45:35.489: [INFO] LastUsedProfileDir: D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 20:45:35.489: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Gungun\SOAP Project\OnlineExaminationSystem\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-29T18:06:23.653Z
+2026-10-29 20:45:35.489: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 20:45:35.489: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 20:45:35.489: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 20:45:35.489: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-30 05:26:25.425: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

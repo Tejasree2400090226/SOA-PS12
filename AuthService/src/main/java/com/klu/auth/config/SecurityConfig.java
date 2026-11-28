@@ -1,3 +1,4 @@
+
 package com.klu.auth.config;
 
 import com.klu.auth.security.JwtAuthenticationFilter;
@@ -46,7 +47,13 @@ public class SecurityConfig {
             )
 
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/", "/auth/login").permitAll()
+                .requestMatchers(
+                    "/",
+                    "/auth/login",
+                    "/v3/api-docs/**",
+                    "/swagger-ui.html",
+                    "/swagger-ui/**"
+                ).permitAll()
                 .anyRequest().authenticated()
             )
 
